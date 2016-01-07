@@ -6,5 +6,5 @@ Para obter o Ofir em seu computador, prossiga com uma dessas alternativas.
 
 > Baixando em um arquivo zipado: [Baixar o Ofir em uma pasta zipada](https://github.com/valdiney/Ofir_Framework-0.1/archive/master.zip)
 
-> Fazendo um Clone do projeto em seu computador.
+> Fazendo um Clone do projeto em seu computador. <br>
 ```git clone https://github.com/valdiney/Ofir_Framework-0.1.git ```
