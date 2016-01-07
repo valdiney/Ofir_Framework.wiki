@@ -3,7 +3,6 @@ Para usar o Ofir em seu computador, você vai precisar: <br>
 > 2. Extensão: PDO habilitada no php.ini
 
 Para obter o Ofir em seu computador, prossiga com uma dessas alternativas.
-***
 
 > Baixando em um arquivo zipado: [Baixar o Ofir em uma pasta zipada](https://github.com/valdiney/Ofir_Framework-0.1/archive/master.zip)
 
