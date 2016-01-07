@@ -1,6 +1,3 @@
-## Sejam todos bem vindos a documentação do Ofir Framework. 
-<small>Uma ferramenta para iniciantes na arquitetura MVC.</small>
-
 Eu dediquei um pouco do meu tempo para escrever essa ferramenta, 
 pelo simples fato de concordar de que o processo de criação em si, é muito divertido.
 Também acredito que todo iniciante em desenvolvimento de software deveria reconstruir a roda. Seja ela qual for!
