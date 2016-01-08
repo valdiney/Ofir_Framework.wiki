@@ -14,3 +14,8 @@ class Basico_Controller extends Controller
     }
 }
 ```
+Todo Controller no Ofir é obrigatório conter a primeira letra em Maiúscula, ser separado por um Underscore, ou seja, um traço rasteiro (_) e precedido da palavra (Controller) <br>
+
+> Nome_Controller <br>
+
+Todo Controller no Ofir deve estender de (Controller)
