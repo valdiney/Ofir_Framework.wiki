@@ -2,7 +2,7 @@ Exigências abaixo para usar o Ofir: <br>
 > 1. Versão do php: >= 5.5.9
 > 2. Extensão: PDO habilitada no php.ini
 
-Para obter o Ofir em seu computador, prossiga com uma dessas alternativas.
+Para obter o Ofir em seu computador prossiga com uma dessas alternativas.
 
 > Baixando em um arquivo zipado: [Baixar o Ofir em uma pasta zipada](https://github.com/valdiney/Ofir_Framework-0.1/archive/master.zip)
 
