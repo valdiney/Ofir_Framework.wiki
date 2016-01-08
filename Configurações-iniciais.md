@@ -10,3 +10,11 @@ O Ofir apresenta esse Controller e esse método, pelo fato dele está declarado 
 > start_application.php <br>
 
 E está localizado da raiz principal do projeto.
+Se você abrir essa página em um editor de texto qualquer verá a seguinte linha de código php:
+
+```PHP
+<?php 
+# Set the name of the first controller of the application 
+# and the first method of the application
+$start_application_by = 'home.index';
+```
