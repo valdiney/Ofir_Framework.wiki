@@ -20,3 +20,6 @@ Todo Controller no Ofir é obrigatório conter a primeira letra em Maiúscula, s
 
 Todo Controller no Ofir deve estender de (Controller) que é uma classe contida dentro da pasta system. <br>
 > Nome_Controller extends Controller <br>
+
+Um Controller deve ser salvo dentro da pasta (controllers), como trata-se de um arquivo php o mesmo tem que ser salvo com essa extensão. <br>
+> Base_Controller.php
