@@ -11,4 +11,4 @@ Os diretórios do Ofir são:
 
 Nós recomendamos que seja tomado bastante cuidado com a pasta (system) pois dentro dela encontra-se o core do Ofir e qualquer mudança nos arquivos contidos nela, implicará em um mal funcionamento do Framework. 
 
-Os nomes dos diretórios são bem auto explicativos.
+Os nomes dos diretórios são bem auto-explicativos.
