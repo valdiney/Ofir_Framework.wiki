@@ -1,4 +1,4 @@
-Para usar o Ofir em seu computador, você vai precisar: <br>
+Exigências abaixo para usar o Ofir: <br>
 > 1. Versão do php: >= 5.5.9
 > 2. Extensão: PDO habilitada no php.ini
 
