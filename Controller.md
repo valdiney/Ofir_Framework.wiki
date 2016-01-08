@@ -18,5 +18,5 @@ Todo Controller no Ofir é obrigatório conter a primeira letra em Maiúscula, s
 
 > Nome_Controller <br>
 
-Todo Controller no Ofir deve estender de (Controller) que é uma classe contida dentro da pasta system<br>
+Todo Controller no Ofir deve estender de (Controller) que é uma classe contida dentro da pasta system. <br>
 > Nome_Controller extends Controller <br>
