@@ -4,4 +4,6 @@ Assim que você executar a aplicação em seu navegador, será apresentada uma p
 
 Por padrão a url apresentada no navegador será: 
 > localhost/Ofir_Framework-0.1/?home=index <br>
-> (home) é o nome do Controller e (index) é o nome do Método desse controller
+> (home) é o nome do Controller e (index) é o nome do Método desse Controller <br>
+
+Nas próximas páginas vamos falar mais sobre isso.
