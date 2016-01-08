@@ -18,4 +18,5 @@ Todo Controller no Ofir é obrigatório conter a primeira letra em Maiúscula, s
 
 > Nome_Controller <br>
 
-Todo Controller no Ofir deve estender de (Controller)
+Todo Controller no Ofir deve estender de (Controller) <br>
+> Nome_Controller extends Controller <br>
