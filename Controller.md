@@ -1,3 +1,16 @@
 Um controller é responsável por fazer a intermediação de um framework php. Quando você acessa alguma página no Ofir, na verdade você está acessando um Controller, o mesmo é responsável por executar um determinado método e o método é responsavel por executar uma ação, podendo ser ela, um acesso aos métodos de um Model ou até mesmo a apresentação de uma View, ou seja, uma visão para o usuário. 
 
 Fique sabendo, que o Controller é uma camada muito importante na arquitetura MVC. Ele realmente é o centro da questão. Ele é quem recebe uma requisição e quem efetua uma resposta. 
+
+Esse é um exemplo de um Controller básico no Ofir: <br>
+
+```php
+<?php 
+class Basico_Controller extends Controller
+{
+    public function apresentar()
+    {
+        echo "Olá, eu sou um método de um Controller.";
+    }
+}
+```
