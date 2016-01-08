@@ -18,3 +18,4 @@ Se você abrir essa página em um editor de texto qualquer verá a seguinte linh
 # and the first method of the application
 $start_application_by = 'home.index';
 ```
+É nessa página que você ira dizer ao Ofir qual Controller e qual método será chamado assim que a sua aplicação for acessada. Imagine isso como o index da sua aplicação. Repare que o valor passado para essa variável é justamente o mesmo apresentado na barra do navegador. 
