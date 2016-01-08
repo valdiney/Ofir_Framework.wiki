@@ -8,4 +8,5 @@ Por padrão a url apresentada no navegador será:
 
 O Ofir apresenta esse Controller e esse método, pelo fato dele está declarado em um arquivo chamado <br>
 > start_application.php <br>
+
 E está localizado da raiz principal do projeto.
