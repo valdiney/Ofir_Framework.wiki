@@ -6,4 +6,6 @@ Por padrão a url apresentada no navegador será:
 > localhost/Ofir_Framework-0.1/?home=index <br>
 > (home) é o nome do Controller e (index) é o nome do Método desse Controller <br>
 
-Nas próximas páginas vamos falar mais sobre isso.
+O Ofir apresenta esse Controller e esse método, pelo fato dele está declarado em um arquivo chamado <br>
+> start_application.php <br>
+E está localizado da raiz principal do projeto.
