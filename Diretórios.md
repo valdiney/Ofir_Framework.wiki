@@ -20,4 +20,4 @@ Dentro deste diretório deve ser colocado todos os Controllers da sua aplicaçã
 Dentro desse diretório, existe um arquivo chamado "database_config.php". Neste arquivo serão declaradas as suas configurações de banco de dados, como: Domínio, Nome do Banco de Dados, Nome de usuário e a senha de acesso.
 Você também possui a opção de declarar as configurações do seu servidor de teste, localhost, como o seu servidor de produção.
 # layouts: 
-Nesse diretório você pode colocar todos os layouts que a sua aplicação usará! Um grande exemplo disso é no fato de que um sistema pode ter uma área administrativa e uma área publica. Geralmente a área administrativa é bem diferente da área publica. Você pode ter vários layoputs!
+Nesse diretório você pode colocar todos os layouts que a sua aplicação usará! Um grande exemplo disso é no fato de que um sistema pode ter uma área administrativa e uma área publica. Geralmente a área administrativa é bem diferente da área publica. O Ofir te possibilita ter vários layouts e todos devem ser colocados dentro desse diretório. 
