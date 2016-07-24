@@ -28,4 +28,6 @@ Nesse diretório ficaram todos os modelos da sua aplicação.
 # public:
 Esse diretório deve conter todos os seus arquivos front-ends, como: js, css, imgs... Todos organizados por tipos de arquivos, como uma pasta para os arquivos css, outra para os arquivos js e img...
 # service:
-Dentro deste diretório deve conter classes que te ajudarão em algum serviço, como: O enviou de um email, upload de imagens... Classes que não precisem de diretórios para funcionar. 
+Dentro deste diretório deve conter classes que te ajudarão em algum serviço, como: O enviou de um email, upload de imagens... Classes que não precisem de diretórios para funcionar, ou seja, as mesma devem está na raiz do diretório service.
+# system:
+Esse diretório é muito importante, pois dentro dele encontra-se o core do Ofir. Em outras palavras, são arquivos indispensáveis para o funcionamento do Framework.
