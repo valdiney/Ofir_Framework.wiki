@@ -32,4 +32,4 @@ Dentro deste diretório deve conter classes que te ajudarão em algum serviço, 
 # system:
 Esse diretório é muito importante, pois dentro dele encontra-se o core do Ofir. Em outras palavras, são arquivos indispensáveis para o funcionamento do Framework.
 # views:
-Dentro de diretório devem conter subdiretórios com para separar de forma organizada todas as suas views. Um sistema pode conter centenas de views e organizar um grupo delas dentro dos seus respectivos diretórios é uma forma que facilita bastante o entendimento. 
+Dentro deste diretório, devem conter subdiretórios para separar de forma organizada todas as suas views. Um sistema pode conter centenas de views e organizar um grupo delas dentro dos seus respectivos diretórios é uma forma que facilita bastante o entendimento. 
