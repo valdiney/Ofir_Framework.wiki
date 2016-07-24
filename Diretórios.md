@@ -23,3 +23,5 @@ Você também possui a opção de declarar as configurações do seu servidor de
 Nesse diretório você pode colocar todos os layouts que a sua aplicação usará! Um grande exemplo disso é no fato de que um sistema pode ter uma área administrativa e uma área publica. Geralmente a área administrativa é bem diferente da área publica. O Ofir te possibilita ter vários layouts e todos devem ser colocados dentro desse diretório. 
 # library: 
 Dentro desse diretório você pode colocar bibliotecas de terceiros que contenham varias pastas para funcionar. O local correto para isso é justamente o diretório library. 
+# Models:
+Nesse diretório ficaram todos os modelos da sua aplicação.
