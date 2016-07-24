@@ -13,3 +13,8 @@ Os diretórios do Ofir são:
 Nós recomendamos que seja tomado bastante cuidado com a pasta (system) pois dentro dela encontra-se o core do Ofir e qualquer mudança nos arquivos contidos nela, implicará em um mal funcionamento do Framework. 
 
 Os nomes dos diretórios são bem auto-explicativos.
+
+# controllers:
+Dentro deste diretório deve ser colocado todos os Controllers da sua aplicação.
+# database: 
+Dentro desse diretório, existe um arquivo chamado "database_config.php". Dentro deste arquivo será declarado as suas configurações de banco de dados, como: Domínio, Nome do Banco de Dados, Nome de usuário e a senha de acesso.
