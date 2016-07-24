@@ -25,3 +25,5 @@ Nesse diretório você pode colocar todos os layouts que a sua aplicação usar�
 Dentro desse diretório você pode colocar bibliotecas de terceiros que contenham varias pastas para funcionar. O local correto para isso é justamente o diretório library. 
 # Models:
 Nesse diretório ficaram todos os modelos da sua aplicação.
+# public:
+Esse diretório deve conter todos os seus arquivos front-ends, como: js, css, imgs... Todos organizados por tipos de arquivos, como uma pasta para os arquivos css, outra para os arquivos js e img...
