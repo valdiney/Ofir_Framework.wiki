@@ -17,4 +17,5 @@ Os nomes dos diretórios são bem auto-explicativos.
 # controllers:
 Dentro deste diretório deve ser colocado todos os Controllers da sua aplicação.
 # database: 
-Dentro desse diretório, existe um arquivo chamado "database_config.php". Dentro deste arquivo será declarado as suas configurações de banco de dados, como: Domínio, Nome do Banco de Dados, Nome de usuário e a senha de acesso.
+Dentro desse diretório, existe um arquivo chamado "database_config.php". Neste arquivo serão declaradas as suas configurações de banco de dados, como: Domínio, Nome do Banco de Dados, Nome de usuário e a senha de acesso.
+Você também possui a opção de declarar as configurações do seu servidor de teste, localhost, como o seu servidor de produção.
